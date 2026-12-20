@@ -225,7 +225,7 @@ The following manual tests were performed during development.
 
 ### Test Evidence
 
-Screenshots and backend terminal logs are included in the testing evidence directory.
+The [testing report](testing-evidence/TESTING_REPORT.md) records the 13 backend and 2 Chromium checks run against this archive, with links to new screenshots and logs. The run used a mocked AI provider and fresh SQLite databases. The [historical photo index](testing-evidence/README.md) describes the original development evidence.
 
 ## 15. Installation and Setup
 
@@ -377,9 +377,9 @@ smartpark-ai-react/
 
 | Team Member | Contribution |
 |---|---|
-| Member 1 | To be completed |
-| Member 2 | To be completed |
-| Member 3 | To be completed |
+| Jamal | AI agent and Backend Development|
+| Shahd | Fronted Integration and Functional Testing|
+| Zeina | Architecture, Documentation and Projecct Integration|
 
 ## 21. Academic Integrity and AI Assistance
 
